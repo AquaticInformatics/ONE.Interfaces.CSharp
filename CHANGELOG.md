@@ -7,6 +7,8 @@ All notable changes to this project will be documented in this file.
 ### Added
 - `pendingPersistence ` to `ScheduledActivity`
 
+- Added `InstrumentErrorNotificationStatus` and `InstrumentErrorNotificationStatuses` protos in `instrument_error_notification_status.proto` to support real-time Instrument Error notifications.
+
 ## Version 7.42.0 - 2026-11-24
 
 ### Added
