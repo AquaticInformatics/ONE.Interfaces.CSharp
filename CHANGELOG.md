@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file.
 
+## Version 7.44.0 - 2026-12-01
+
+### Added
+
+- Added `InstrumentErrorManual` and `InstrumentErrorManuals` to store instrument error manual records (instrument manual and support article links) by instrument type and culture.
+- Added `instrumentErrorManuals` (field 10) to `InstrumentHealth`.
+
+### Changed
+
+- Changed `reportedTimeUtc`, `notifiedAtUtc` and `lastSummarySentAtUtc` in `InstrumentErrorNotificationStatus(es)` from `Timestamp` to `JsonTicksDateTime`.
+
 ## Version 7.43.0 - 2026-11-25
 
 ### Added
