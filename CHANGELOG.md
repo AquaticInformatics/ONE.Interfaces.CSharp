@@ -2,11 +2,18 @@
 
 All notable changes to this project will be documented in this file.
 
-## Version 7.43.0 - 2026-11-25
+## Version 7.44.0 - 2026-12-01
 
 ### Added
 
 - Added `InstrumentErrorManual` and `InstrumentErrorManuals` to store instrument error manual records (device manual and support article links) by instrument type and culture.
+- Added `instrumentErrorManuals` (field 10) to `InstrumentHealth`.
+
+## Version 7.43.0 - 2026-11-25
+
+### Added
+
+- Added `InstrumentErrorNotificationStatus` and `InstrumentErrorNotificationStatuses` protos in `instrument_error_notification_status.proto` to support real-time Instrument Error notifications.
 
 ## Version 7.42.0 - 2026-11-24
 
