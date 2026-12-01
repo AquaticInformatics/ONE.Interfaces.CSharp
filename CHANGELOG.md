@@ -9,6 +9,11 @@ All notable changes to this project will be documented in this file.
 - Added `InstrumentErrorManual` and `InstrumentErrorManuals` to store instrument error manual records (device manual and support article links) by instrument type and culture.
 - Added `instrumentErrorManuals` (field 10) to `InstrumentHealth`.
 
+### Changed
+
+- Replaced `createdById`, `createdOn`, `modifiedById` and `modifiedOn` in `InstrumentErrorManual` with `recordAuditInfo` (`RecordAuditInfo`, field 99).
+- Changed `reportedTimeUtc`, `notifiedAtUtc` and `lastSummarySentAtUtc` in `InstrumentErrorNotificationStatus(es)` from `Timestamp` to `JsonTicksDateTime`.
+
 ## Version 7.43.0 - 2026-11-25
 
 ### Added
