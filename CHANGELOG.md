@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## Version 7.45.0 - 2026-12-10
+
+### Added
+
+- Added `InsightsEvent` and `InsightsEvents` models to support pushing application telemetry trace events to Azure Application Insights.
+
 ## Version 7.44.0 - 2026-11-30
 
 ### Added
