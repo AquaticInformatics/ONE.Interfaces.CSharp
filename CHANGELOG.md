@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## Version 7.44.0 - 2026-12-01
+## Version 7.46.0 - 2026-12-15
 
 ### Added
 
@@ -12,6 +12,17 @@ All notable changes to this project will be documented in this file.
 ### Changed
 
 - Changed `reportedTimeUtc`, `notifiedAtUtc` and `lastSummarySentAtUtc` in `InstrumentErrorNotificationStatus(es)` from `Timestamp` to `JsonTicksDateTime`.
+
+## Version 7.45.0 - 2026-12-10
+
+### Added
+
+- Added `InsightsEvent` and `InsightsEvents` models to support pushing application telemetry trace events to Azure Application Insights.
+
+## Version 7.44.0 - 2026-11-30
+
+### Added
+- `pendingPersistence ` to `ScheduledActivity`
 
 ## Version 7.43.0 - 2026-11-25
 
