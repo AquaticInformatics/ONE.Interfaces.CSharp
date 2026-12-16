@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## Version 7.46.1 - 2026-12-16
+
+### Changed
+
+- Changed `InstrumentErrorManual` to include update mask property.
+
 ## Version 7.46.0 - 2026-12-15
 
 ### Added
