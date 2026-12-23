@@ -7,7 +7,8 @@ All notable changes to this project will be documented in this file.
 ### Added
 
 - Added `reportRunId` to `DatasetEventMessageData` so dataset fill events can be correlated with the scheduled report run that requested them.
-- Added `REPORT_RUN_STATUS_RENDER_IN_PROGRESS` = 8 to `EnumReportRunStatus` so a report run can be marked as rendering, preventing duplicate render requests from starting additional renders.
+- Added `REPORT_RUN_STATUS_DATASET_FILL_REQUESTED` = 8 to `EnumReportRunStatus` to mark a report run whose dataset fill has been requested and is pending.
+- Added `REPORT_RUN_STATUS_RENDER_IN_PROGRESS` = 9 to `EnumReportRunStatus` so a report run can be marked as rendering, preventing duplicate render requests from starting additional renders.
 
 ## Version 7.45.0 - 2026-12-10
 
