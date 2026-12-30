@@ -8,6 +8,7 @@ All notable changes to this project will be documented in this file.
 
 - Added `reportRunId` to `DatasetEventMessageData` so dataset fill events can be correlated with the scheduled report run that requested them.
 - Added `requestId` to `DatasetEventMessageData` so the dataset fill request's id is echoed back and the receiver can verify the event belongs to the request it sent.
+- Added `datasetFillTime` to `SignalROneHubDatasetEvent` so the `Dataset_Fill_Successful` notification carries the timestamp of the dataset version the fill stored.
 - Added `REPORT_RUN_STATUS_DATASET_FILL_REQUESTED` = 8 to `EnumReportRunStatus` to mark a report run whose dataset fill has been requested and is pending.
 - Added `REPORT_RUN_STATUS_RENDER_IN_PROGRESS` = 9 to `EnumReportRunStatus` so a report run can be marked as rendering, preventing duplicate render requests from starting additional renders.
 
